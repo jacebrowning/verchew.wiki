@@ -15,10 +15,10 @@ $ brew install verchew
 ```yml
 programs:
   - name: Python
-    command: python --version
+    command: python
     output: Python 3.5.
   - name: R
-    command: R --version
+    command: R
     output: R version 3.
 ```
 
