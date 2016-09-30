@@ -37,19 +37,19 @@ programs:
 ```
 $ verchew
 
-Checking the version of Python:
+Checking the version of Python...
 
 $ python --version
 Python 3.5.2
 ✔ MATCHED: Python 3.5.
 
-Checking the version of R:
+Checking the version of R...
 
 $ R --version
 R version 2.5
 ✖ EXPECTED: R version 3.
 
-Checking the version of Redis:
+Checking the version of Redis...
 
 $ redis-server --version
 Redis server v=3.2.1
