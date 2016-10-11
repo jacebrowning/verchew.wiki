@@ -3,13 +3,7 @@
 # Install
 
 ```sh
-$ go get https://jacebrowning/verchew
-```
-
-or
-
-```sh
-$ brew install verchew
+$ pip install verchew
 ```
 
 # Configure
