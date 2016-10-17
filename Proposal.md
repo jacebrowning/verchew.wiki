@@ -8,22 +8,24 @@ $ pip install verchew
 
 # Configure
 
-```yml
-programs:
-  - name: Python
-    cli:
-      command: python
-      version: Python 3.5.
-  - name: R
-    cli:
-      command: R
-      version: R version 3.
-  - name: Redis
-    cli:
-      command: redis-server
-      version: Redis server v=3.2.
-    web:
-      url: http://localhost:6379
+```ini
+[Python]
+
+cli = python
+version = Python 3.5.
+
+[R]
+
+cli = R
+version = R version 3.
+
+[Redis]
+
+cli = redis-server
+version = Redis server v=3.2.
+
+web = http://localhost:6379
+
 ```
 
 # Run
@@ -50,5 +52,8 @@ Redis server v=3.2.1
 ✔ MATCHED: Redis server v=3.2.1
 $ ping http://localhost:6379
 ✔ FOUND
+
+Results: ✔ ✖ ✔ ✔
+
 ```
 
